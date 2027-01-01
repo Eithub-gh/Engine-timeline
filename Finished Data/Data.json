@@ -1,0 +1,6 @@
+{
+    "class": {"simple call": "class {}():\n     def __init__(self):"},
+    "function": {"simple call": "def {}():"},
+    "plus_possibilities1": {"function" : "\n    def {}(self):", "Attribute": "\n    self.{} = "},
+    "plus_possibilities2": {"variable": "\n    {} = "}
+}
